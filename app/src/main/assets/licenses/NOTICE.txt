@@ -1,0 +1,5 @@
+trattoonwan 0.1.0, based on Tratto v1.2.0 by Andrea Brescia.
+Changes by YanZhao1027 include Chinese UI and local network projection.
+See LICENSE for the MIT license. The Apache License 2.0 applies to Material
+Symbols (Google), AndroidX including Jetpack Compose and Ink, and PdfBox-Android.
+See OFL-Manrope.txt, OFL-Liberation.txt and Hershey-fonts.txt for font credits.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">trattoonwan</string>
+    <string name="nuova_nota">新建笔记</string>
+    <string name="nota_rapida">速记</string>
+    <string name="servizio_nota_rapida">trattoonwan 速记</string>
+    <string name="servizio_nota_rapida_riassunto">随时在其他应用上方打开速记便签</string>
+    <string name="servizio_nota_rapida_descrizione">此服务仅用于通过无障碍按钮或音量键快捷方式打开速记。它不会读取屏幕、监视书写或触摸操作，也不会收集或发送数据。</string>
+</resources>
